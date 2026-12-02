@@ -24,3 +24,4 @@ Teaching Assistants: **Jia Li**, Qiang Zhou, Yi Song.
 8. [第八次习题课：微分中值与洛必达（PDF）]({{ '/files/Advance%20Math%20%28B%29/Lec_08.pdf' | relative_url }})
 9. [第九次习题课：Taylor 公式、极值与凹凸性（PDF）]({{ '/files/Advance%20Math%20%28B%29/Lec_09.pdf' | relative_url }})
 10. [第十次习题课：向量代数、平面与直线方程（PDF）]({{ '/files/Advance%20Math%20%28B%29/Lec_10.pdf' | relative_url }})
+11. [第十一次习题课：空间曲线、多元函数的极限与连续（PDF）]({{ '/files/Advance%20Math%20%28B%29/Lec_11.pdf' | relative_url }})
